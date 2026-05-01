@@ -1,0 +1,210 @@
+[data-flux-field]:not(ui-radio, ui-checkbox) {
+    @apply grid gap-2;
+}
+
+[data-flux-label] {
+    @apply !mb-0 !leading-tight;
+}
+
+input:focus[data-flux-control],
+textarea:focus[data-flux-control],
+select:focus[data-flux-control] {
+    @apply outline-hidden ring-2 ring-accent ring-offset-2 ring-offset-accent-foreground;
+}
+
+.nav-login,
+.nav-register,
+.btn-primary,
+.btn-secondary,
+.btn-light,
+.btn-dark,
+.btn-white,
+.service-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    border-radius: 999px;
+    font-weight: 800;
+    transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease, color 180ms ease;
+}
+
+.nav-login {
+    min-height: auto;
+    padding: 10px 4px;
+    color: rgba(241, 247, 246, 0.78);
+    font-size: 0.87rem;
+}
+
+.nav-register,
+.btn-primary {
+    background: var(--propaps-caribbean-green);
+    color: var(--propaps-rich-black);
+    box-shadow: 0 0 22px rgba(0, 223, 129, 0.24);
+}
+
+.nav-register {
+    padding: 10px 18px;
+    font-size: 0.87rem;
+}
+
+.nav-login:hover,
+.nav-register:hover,
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-light:hover,
+.btn-dark:hover,
+.btn-white:hover,
+.service-button:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-light,
+.btn-dark,
+.btn-white {
+    padding: 14px 24px;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.04);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-light {
+    background: #ffffff;
+    color: var(--propaps-rich-black);
+}
+
+.btn-dark {
+    background: var(--propaps-rich-black);
+    color: #ffffff;
+}
+
+.btn-white {
+    background: #ffffff;
+    color: var(--propaps-rich-black);
+}
+
+.feature-card,
+.service-card,
+.testimonial-grid article,
+.step-card {
+    background: #ffffff;
+    border: 1px solid rgba(112, 125, 125, 0.18);
+    border-radius: 20px;
+}
+
+.feature-card,
+.service-card,
+.testimonial-grid article {
+    transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.feature-card:hover,
+.service-card:hover,
+.testimonial-grid article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 42px rgba(0, 15, 11, 0.1);
+}
+
+.portfolio-card {
+    position: relative;
+    padding: 34px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 24px;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.34);
+    backdrop-filter: blur(18px);
+}
+
+.portfolio-card::before {
+    position: absolute;
+    z-index: -1;
+    inset: -42px;
+    background: radial-gradient(circle, rgba(0, 223, 129, 0.28), transparent 62%);
+    filter: blur(26px);
+    content: "";
+}
+
+.price-panel {
+    position: relative;
+    align-self: center;
+    padding: 32px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 22px;
+}
+
+.public-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border: 1px solid rgba(112, 125, 125, 0.18);
+    border-radius: 16px;
+}
+
+.public-table th,
+.public-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid rgba(112, 125, 125, 0.14);
+}
+
+.public-table th {
+    background: var(--propaps-anti-flash-white);
+    color: var(--propaps-rich-black);
+    font-weight: 850;
+}
+
+.public-form-field {
+    display: grid;
+    gap: 8px;
+}
+
+.public-form-field label {
+    color: var(--propaps-rich-black);
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+.public-form-field input,
+.public-form-field select,
+.public-form-field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background: var(--propaps-anti-flash-white);
+    border: 1px solid rgba(112, 125, 125, 0.22);
+    border-radius: 10px;
+    color: var(--propaps-rich-black);
+}
+
+.public-form-field input:focus,
+.public-form-field select:focus,
+.public-form-field textarea:focus {
+    border-color: var(--propaps-caribbean-green);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 223, 129, 0.18);
+}
+
+@media (max-width: 620px) {
+    .btn-primary,
+    .btn-secondary,
+    .btn-light,
+    .btn-dark,
+    .btn-white {
+        width: 100%;
+    }
+
+    .portfolio-card,
+    .price-panel {
+        padding: 24px;
+        border-radius: 20px;
+    }
+}
